@@ -1,4 +1,4 @@
-apiVersion: argoproj.io/v1alpha1
+apiVersion: argoproj.io/v1alpha1 #comment
 kind: Rollout
 metadata:
   name: example-application
